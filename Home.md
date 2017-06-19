@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0BwZ3W078iF8CUzRTcWJxWExTY0U/view)
+![](https://drive.google.com/open?id=0BwZ3W078iF8CUzRTcWJxWExTY0U)
 ## **Resumo:**
 atualmente. Uma destas opções é o Role Playing Game Online ou RPG Online, que está entre as mais antigas subdivisões de jogos digitais, tendo em vista que o RPG tem sua origem em jogos de tabuleiro com dados, mapas físicos e manuais. Por meio dos avanços tecnológicos, informatização de sistemas e automação em massa, os jogos avançaram. Com o RPG não foi diferente, mas em mínima escala. Com isso, ao observar as deficiências do mercado no oferecimento de aplicações e serviços de RPG Online, o presente trabalho buscará desenvolver uma aplicação online em desktop com interface gráfica, gerenciamento de contas online e um módulo chat instantâneo, juntamente com um módulo de comunicação por voz utilizando a tecnologia voIP, tendo assim como objetivo obter como produto final um aplicativo que atenda essas deficiências mercantis, e possibilite uma interação entre mais amigável entre os usuários.
  
