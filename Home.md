@@ -1,0 +1,10 @@
+![](https://drive.google.com/file/d/0BwZ3W078iF8CUzRTcWJxWExTY0U/view)
+## **Resumo:**
+atualmente. Uma destas opções é o Role Playing Game Online ou RPG Online, que está entre as mais antigas subdivisões de jogos digitais, tendo em vista que o RPG tem sua origem em jogos de tabuleiro com dados, mapas físicos e manuais. Por meio dos avanços tecnológicos, informatização de sistemas e automação em massa, os jogos avançaram. Com o RPG não foi diferente, mas em mínima escala. Com isso, ao observar as deficiências do mercado no oferecimento de aplicações e serviços de RPG Online, o presente trabalho buscará desenvolver uma aplicação online em desktop com interface gráfica, gerenciamento de contas online e um módulo chat instantâneo, juntamente com um módulo de comunicação por voz utilizando a tecnologia voIP, tendo assim como objetivo obter como produto final um aplicativo que atenda essas deficiências mercantis, e possibilite uma interação entre mais amigável entre os usuários.
+ 
+**Palavras-chave:** Jogos digitais. Role Playing Game. Desenvolvimento de aplicativo.
+ 
+## **_Abstract:_**
+_The digital games and tools market has a wide range of categories currently available. One of these options is the Role Playing Game Online or RPG Online, which is among the oldest subdivisions of digital games, given that the RPG has its origin in board games with dices, physical maps and manuals. Through technological advances, informatization of systems and mass automation, the games have advanced. With RPG it was no different but on a minimal scale. With this, in observing the market's shortcomings in the offer of online RPG applications and services, the present essay will seek to develop an online desktop application with graphical interface, online account management and an instant chat module, along with a communication module by voice using the voIP technology, aiming to obtain as final product an application that meets these market shortcomings, and enables a more friendly interaction between users._
+ 
+_**Keywords:** Digital games. Role Playing Game. Application development._
